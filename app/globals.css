@@ -1,0 +1,45 @@
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 17% 66%,#ede8ff,transparent 59%),#f8f7ff;color:#201a3e;font:16px Arial,sans-serif;--v:#6842df}
+header,.brand,button,span,small,.facts,.row,label div,footer{display:flex;align-items:center}
+header,.row{justify-content:space-between}
+header{height:84px;max-width:1300px;margin:auto;padding:0 6%}
+.brand{font-size:25px;letter-spacing:-1.2px;font-weight:800;gap:10px}
+.brand span{background:var(--v);color:white;border-radius:11px;padding:8px;transform:rotate(-6deg)}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit;justify-content:center;font-weight:600;gap:8px}
+button:disabled{cursor:default;opacity:.5}
+.link,.back{font-size:14px;background:#ffffff95;border:1px solid #dcd7ed;border-radius:11px;padding:11px 16px;color:#494162}
+.link svg{width:16px;height:16px}
+.link:hover,.back:hover{background:white}
+main{min-height:calc(100svh - 84px);padding:42px 5% 72px;display:flex;align-items:center;justify-content:center}
+.intro{gap:clamp(48px,8vw,130px)}
+.hero{width:min(44vw,490px)}
+small{width:fit-content;gap:7px;color:#5730c7;background:#e8e1ff;border-radius:22px;padding:8px 14px;font-size:14px;font-weight:600}
+h1{font-size:clamp(52px,6vw,82px);line-height:1.01;letter-spacing:-.062em;margin:20px 0}
+em,.facts svg,strong,.result svg,.result h1{color:var(--v);font-style:normal}
+p{color:#635f76;line-height:1.6;margin:0}
+.hero p{font-size:18px;max-width:450px}
+.facts{gap:22px;margin-top:24px;font-size:15px;font-weight:600}
+span{gap:7px}.facts svg,label svg,footer svg{width:20px;height:20px;flex:none}
+img{display:block;width:95%;margin:22px 0 0 -2%}
+.card{background:white;width:min(440px,100%);border:1px solid #ebe7f8;border-radius:26px;padding:42px 38px;box-shadow:0 22px 65px #37258712,0 4px 12px #37258706}
+h2{font-size:32px;letter-spacing:-1.3px;margin:0 0 8px}
+label{font-size:15px;display:block;margin-top:26px;font-weight:600}
+label div{border:1px solid #dcd9e8;border-radius:12px;margin-top:10px;padding:0 16px;color:#89849f;gap:12px}
+label div:focus-within{border-color:var(--v);box-shadow:0 0 0 3px #eeeaff}
+input{width:100%;font:16px Arial;color:#201a3e;height:54px;background:transparent;border:none;outline:none}
+input::placeholder{color:#938fa5}
+.primary{background:var(--v);color:white;border-radius:12px;width:100%;min-height:55px;margin-top:30px;box-shadow:0 5px 12px #6942de26}
+.primary:hover:enabled{background:#5731cb}
+footer{gap:10px;font-size:13px;line-height:1.5;margin-top:21px;color:#69647d}footer svg{color:var(--v)}
+[role=alert]{color:#aa2446;margin-top:12px}
+.quiz{width:min(680px,100%)}progress{width:100%;height:9px;accent-color:var(--v);margin:16px 0 26px;border:0;border-radius:12px;overflow:hidden}
+progress::-webkit-progress-bar{background:#eeeafc}progress::-webkit-progress-value{background:var(--v)}
+.quiz h2{font-size:26px;line-height:1.3;margin-bottom:26px;letter-spacing:-.7px}
+.option{width:100%;text-align:left;justify-content:flex-start;border:1px solid #dad5ea;border-radius:13px;padding:13px;gap:13px;margin:12px 0;font-weight:500;line-height:1.35}
+.option b{background:#f1eff9;padding:7px 11px;border-radius:8px}
+.option:hover,.option[aria-pressed=true]{border-color:var(--v);background:#f6f3ff}
+.option[aria-pressed=true] b{background:var(--v);color:white}
+.option svg{margin-left:auto;color:var(--v);flex:none}
+.actions{margin-top:30px}.actions button{width:auto;margin:0;min-height:48px;padding:0 20px}
+.result{text-align:center}
+@media(max-width:900px){.intro{gap:28px}.card{padding:30px 24px}.facts{gap:12px;font-size:13px}}
+@media(max-width:780px){header{height:68px}.brand{font-size:21px}.link{padding:9px 12px}main{padding:24px 5% 40px;min-height:auto}.intro{flex-direction:column;gap:22px}.hero{width:min(440px,100%);position:relative}.hero p{font-size:16px}.hero img{position:absolute;top:26px;right:-4%;width:36%;margin:0}h1{font-size:clamp(32px,10vw,46px);margin:12px 0}.facts{margin-top:16px;justify-content:space-between;gap:4px}.facts svg{width:16px}span{gap:4px}h2{font-size:26px}.card{padding:26px 20px}label{margin-top:20px}.quiz h2{font-size:22px}.row{font-size:14px}small{font-size:12px;padding:6px 9px}.actions button{padding:0 11px}.result h1{font-size:52px}}

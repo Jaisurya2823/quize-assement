@@ -1,0 +1,41 @@
+QuizMint | AI Basics Assessment
+VS Code setup for Windows, macOS or Linux
+
+1. Extract the ZIP. In VS Code choose File > Open Folder and select QuizMint
+   (the folder containing package.json). Install Node.js 22.13+ with npm.
+2. Create a file called .dev.vars in the QuizMint folder. Add this line,
+   replacing the example value with a long private code of your own.
+
+RESULTS_KEY=replace_with_your_private_code
+
+3. Open Terminal > New Terminal. Run these commands one at a time.
+   The first command needs internet access. Run the SQL command only once
+   for each new local database.
+
+npm ci
+npm run build
+node --import ./scripts/sites-env.mjs ./node_modules/wrangler/bin/wrangler.js d1 execute DB --local --config dist/server/wrangler.json --persist-to .wrangler/state --file drizzle/0000_concerned_pet_avengers.sql
+npm run dev
+
+4. Open the local URL printed by the terminal. Stop with Ctrl+C.
+   Next time just run npm run dev.
+
+Tanglish quick guide
+ZIP extract pannunga. VS Code-la QuizMint folder open pannunga.
+Mela irukkura steps follow pannunga. Terminal-la varra local link open pannunga.
+Excel file venumna Organizer click panni, unga private code enter pannitu
+Download Excel click pannunga.
+
+Local results stay on this computer in .wrangler/state. Keep that folder
+to retain local records. Each Excel download contains the current results.
+To get the original hosted results, use Organizer on the live website.
+The ZIP excludes participant data, private codes and installed dependencies.
+Do not share .dev.vars or the results workbook with participants.
+
+Edit questions in app/api/quiz/questions.ts. Each row contains the topic,
+question, four options and correct option number (A=0, B=1, C=2, D=3).
+Keep 30 rows unless you also update the scoring logic and interface.
+The interface is in app/page.tsx and app/globals.css.
+The database and Excel handlers are in app/api/quiz/.
+The included hosting manifest identifies the original project. For a separate
+deployment, configure a new project, DB binding and RESULTS_KEY secret.
